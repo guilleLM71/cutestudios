@@ -43,7 +43,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: #FDFCF0 url('https://vogastudios.com/wp-content/uploads/2025/09/circulo-dorado-modelo-perla.png') center/contain no-repeat;
+  background: #FDFCF0 url('/images/perla/circulo-dorado-modelo-perla.png') center/contain no-repeat;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -119,7 +119,7 @@
 }
 
 .laurel-wreath {
-  background: url('https://vogastudios.com/wp-content/uploads/2025/12/modelo-perla-laurel-al-rededor-principal.png') center/contain no-repeat;
+  background: url('/images/perla/modelo-perla-laurel-al-rededor-principal.png') center/contain no-repeat;
   padding: 80px 20px;
   margin-bottom: 2rem;
 }

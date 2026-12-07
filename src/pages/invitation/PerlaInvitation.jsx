@@ -57,7 +57,7 @@ function PerlaInvitation() {
       <audio 
         ref={audioRef} 
         loop 
-        src="https://vogastudios.com/wp-content/uploads/2025/12/Until-I-Found-You-Stephen-Sanchez-Espanol-Lyrics-margarita.mp3" 
+        src="/audio/perla.mp3" 
       />
 
       {/* Splash Screen */}
@@ -130,14 +130,14 @@ function PerlaInvitation() {
 
         <section className="perla-locations">
           <div className="location-card">
-            <img src="https://vogastudios.com/wp-content/uploads/2025/12/icono-iglesia-modelo-perla-BODA.gif" alt="Ceremonia" />
+            <img src="/images/perla/icono-iglesia-modelo-perla-BODA.gif" alt="Ceremonia" />
             <h3>Ceremonia Religiosa</h3>
             <p className="time">13:00 Hrs</p>
             <p className="place">Iglesia San Sebastian</p>
             <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" className="perla-btn">VER UBICACIÓN</a>
           </div>
           <div className="location-card">
-            <img src="https://vogastudios.com/wp-content/uploads/2025/12/icon-copas-modelo-perla-BODA.gif" alt="Recepción" />
+            <img src="/images/perla/icon-copas-modelo-perla-BODA.gif" alt="Recepción" />
             <h3>Recepción</h3>
             <p className="time">15:00 Hrs</p>
             <p className="place">Salón de eventos Castrillo</p>
@@ -163,7 +163,7 @@ function PerlaInvitation() {
         </section>
 
         <section className="perla-gifts">
-          <img src="https://vogastudios.com/wp-content/uploads/2025/12/icono-sobre-blanco-MR.gif" alt="Regalos" />
+          <img src="/images/perla/icono-sobre-blanco-MR.gif" alt="Regalos" />
           <h3>Mesa de Regalos</h3>
           <p>Tu presencia es nuestro mejor regalo, pero si deseas tener un detalle con nosotros:</p>
           <div className="gift-box">
