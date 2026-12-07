@@ -7,6 +7,7 @@ import XvAnos from './pages/XvAnos'
 import OtrosEventos from './pages/OtrosEventos'
 import InvitationTemplate from './pages/invitation/InvitationTemplate'
 import { isMirrored, mirroredPath } from './data/mirroredModels'
+import useReveal from './hooks/useReveal'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -19,6 +20,7 @@ function ScrollToTop() {
 }
 
 function MainLayout({ children }) {
+  useReveal()
   return (
     <>
       <Header />

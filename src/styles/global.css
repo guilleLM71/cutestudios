@@ -39,9 +39,27 @@ html {
   scroll-behavior: smooth;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 a {
   text-decoration: none;
   color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid #8f8378;
+  outline-offset: 3px;
 }
 
 ul {
@@ -51,6 +69,18 @@ ul {
 img {
   max-width: 100%;
   display: block;
+}
+
+/* Revelado suave al hacer scroll (se activa por JS; sin JS queda visible). */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 h1, h2, h3, h4, h5, h6 {

@@ -13,11 +13,11 @@ function Hero({
     <section className="hero" id="inicio">
       <div className="hero-content">
         {showCategories && (
-          <div className="hero-categories">
+          <div className="hero-categories" aria-label="Categor�as">
             <Link to="/">BODAS</Link>
-            <span className="separator"></span>
+            <span className="separator" aria-hidden="true"></span>
             <Link to="/mis-15">XV AÑOS</Link>
-            <span className="separator"></span>
+            <span className="separator" aria-hidden="true"></span>
             <Link to="/eventos">OTROS EVENTOS</Link>
           </div>
         )}

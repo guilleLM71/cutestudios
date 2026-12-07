@@ -6,7 +6,7 @@ function CatalogItem({ name, color, image, path, external }) {
     <div className="catalog-item">
       <div className="catalog-img" style={{ backgroundColor: color }}>
         {image ? (
-          <img src={image} alt={`Modelo ${name}`} className="catalog-actual-img" />
+          <img src={image} alt={`Modelo ${name}`} className="catalog-actual-img" loading="lazy" decoding="async" />
         ) : (
           <span className="catalog-img-text">{name}</span>
         )}
